@@ -419,8 +419,8 @@
         .section {
             padding: 100px 0;
             position: relative;
-            opacity: 0;
-            transform: translateY(50px);
+            /* opacity: 0; */
+            /* transform: translateY(50px); */
             transition: opacity 0.6s ease-out, transform 0.6s ease-out;
         }
 
@@ -1620,7 +1620,7 @@
                         observer.unobserve(entry.target);
                     }
                 });
-            }, { threshold: 0.1 });
+            }, { threshold: 0.01 });
             sections.forEach(section => observer.observe(section));
 
             // Scroll to Top Button
@@ -1642,3 +1642,4 @@
 </body>
 
 </html>
+
